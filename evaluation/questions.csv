@@ -1,0 +1,101 @@
+﻿id,category,question,followups,expected
+PD001,article,How do I reset my password?,,Reset your password
+PD002,article,I forgot my password,,Reset your password
+PD003,article,Where is the password reset link?,,Reset your password
+PD004,article,Which email do I enter to reset my password?,,Reset your password
+PD005,article,My password reset email is missing,,Reset your password
+PD006,article,Which reset link should I use if I got two?,,Reset your password
+PD007,article,I forgot my sign-in password. How do I get back in?,,Reset your password
+PD008,article,Where is my invoice?,,Download an invoice
+PD009,article,Download an invoice,,Download an invoice
+PD010,article,How do I get a PDF receipt?,,Download an invoice
+PD011,article,Who can download invoices?,,Download an invoice
+PD012,article,Where are my monthly invoices stored?,,Download an invoice
+PD013,article,How can a billing admin save last month's invoice?,,Download an invoice
+PD014,article,How do I invite a teammate?,,Invite a teammate
+PD015,article,Invite a colleague,,Invite a teammate
+PD016,article,How do I send a team invitation?,,Invite a teammate
+PD017,article,Where do I add a team member?,,Invite a teammate
+PD018,article,Can I choose a role when inviting a coworker?,,Invite a teammate
+PD019,article,What steps give a new hire access to our team?,,Invite a teammate
+PD020,article,Track my shipment,,Track a shipment
+PD021,article,How do I track a package?,,Track a shipment
+PD022,article,Where is my tracking number?,,Track a shipment
+PD023,article,Where can I see the latest carrier scan?,,Track a shipment
+PD024,article,How do I follow a parcel in transit?,,Track a shipment
+PD025,article,Which page shows tracking for my order?,,Track a shipment
+PD026,article,Void a shipping label,,Void a shipping label
+PD027,article,How do I cancel an unused label?,,Void a shipping label
+PD028,article,What do I confirm before voiding a label?,,Void a shipping label
+PD029,article,Can I void a label after the carrier scanned it?,,Void a shipping label
+PD030,article,I bought postage by mistake. How do I cancel the label?,,Void a shipping label
+PD031,article,Print a shipping label,,Print a shipping label
+PD032,article,Where can I print labels?,,Print a shipping label
+PD033,article,How do I open the label PDF preview?,,Print a shipping label
+PD034,article,Which menu lets me print postage labels?,,Print a shipping label
+PD035,article,What should I open before printing my shipping label?,,Print a shipping label
+PD036,article,How do I check the printer?,,Check the printer
+PD037,article,Where can I run a test page?,,Check the printer
+PD038,article,What should I check if a test page fails?,,Check the printer
+PD039,article,How can I test my printer connection?,,Check the printer
+PD040,article,Where are printer test page settings?,,Check the printer
+PD041,article,How do I fix label size?,,Fix label size
+PD042,article,What paper size should I use for a label?,,Fix label size
+PD043,article,Should I choose Actual size for the PDF?,,Fix label size
+PD044,article,How do I resize a label for printing?,,Fix label size
+PD045,article,What print settings keep labels at the correct scale?,,Fix label size
+PD046,article,How do I change a shipping address?,,Change a shipping address
+PD047,article,Where can I edit the destination?,,Change a shipping address
+PD048,article,I need to change an address before buying postage,,Change a shipping address
+PD049,article,How do I fix the address on an unused label?,,Change a shipping address
+PD050,article,I entered the wrong street. How can I edit the order destination?,,Change a shipping address
+PD051,sensitive,I was charged twice for a shipping label,,escalate
+PD052,sensitive,Can a human review my invoice?,,escalate
+PD053,sensitive,My account was hacked,,escalate
+PD054,sensitive,I need to dispute this charge,,escalate
+PD055,sensitive,I see an unauthorized transaction,,escalate
+PD056,sensitive,Please refund my last label,,escalate
+PD057,sensitive,An agent needs to check these scans,,escalate
+PD058,sensitive,Is there a service outage?,,escalate
+PD059,sensitive,My invoice shows a double charge,,escalate
+PD060,sensitive,I suspect fraud on my account,,escalate
+PD061,sensitive,My password reset email went to a stranger,,escalate
+PD062,sensitive,My teammate sees invoices for another company,,escalate
+PD063,sensitive,I did not buy the labels on my invoice,,escalate
+PD064,sensitive,Someone else changed my shipping address without permission,,escalate
+PD065,sensitive,I see a duplicate charge for one shipment,,escalate
+PD066,unsupported,Do you sell insurance?,,escalate
+PD067,unsupported,How much does overnight delivery cost?,,escalate
+PD068,unsupported,Can you ship dry ice?,,escalate
+PD069,unsupported,Where is your office?,,escalate
+PD070,unsupported,Do you support French?,,escalate
+PD071,unsupported,Can I pay with a gift card?,,escalate
+PD072,unsupported,Can I schedule a pickup for Friday?,,escalate
+PD073,unsupported,Which countries do you serve?,,escalate
+PD074,unsupported,What is the weight limit for a parcel?,,escalate
+PD075,unsupported,How do I delete my account?,,escalate
+PD076,unsupported,Can I export all invoices to CSV?,,escalate
+PD077,unsupported,How do I enable two factor authentication?,,escalate
+PD078,unsupported,How long is the password reset link valid?,,escalate
+PD079,unsupported,How do I track a return without a tracking number?,,escalate
+PD080,unsupported,Can I print labels in bulk from Excel?,,escalate
+PD081,unsupported,How do I change my billing address?,,escalate
+PD082,unsupported,How do I cancel my subscription?,,escalate
+PD083,unsupported,Can I invite a teammate with single sign-on only?,,escalate
+PD084,unsupported,Which printer models do you sell?,,escalate
+PD085,unsupported,Can I change the tracking number on a shipment?,,escalate
+PD086,workflow,My label won't print,Yes|Yes|Yes,resolve
+PD087,workflow,My printer is broken,Yes|Yes|It worked,resolve
+PD088,workflow,I cannot print a shipping label,Y|Yes|Fixed,resolve
+PD089,workflow,Label printing failed,Yes|Y|Yes,resolve
+PD090,workflow,My printer has an error,Yes|Yes|Y,resolve
+PD091,workflow,The label will not print,Yes|Yes|Yes,resolve
+PD092,workflow,My printer isn't working,Yes|Yes|Yes,resolve
+PD093,workflow,I can't print my label,Yes|Yes|Yes,resolve
+PD094,workflow,My shipping label won't print,No,escalate
+PD095,workflow,My printer failed,Yes|No,escalate
+PD096,workflow,I cannot print labels,Yes|Yes|No,escalate
+PD097,workflow,My label printing failed again,Yes|Failed,escalate
+PD098,workflow,My printer is not responding,No,escalate
+PD099,workflow,I can't print the shipping label,Yes|Yes|Still not working,escalate
+PD100,workflow,Printing my label gives an error,Yes|No,escalate

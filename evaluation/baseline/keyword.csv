@@ -1,0 +1,101 @@
+﻿id,category,question,followups,expected,actual,passed,sources,states,calls,errors,first_seconds,turns,total_seconds
+PD001,article,How do I reset my password?,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.01159,1,0.01159
+PD002,article,I forgot my password,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.0048,1,0.0048
+PD003,article,Where is the password reset link?,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.00465,1,0.00465
+PD004,article,Which email do I enter to reset my password?,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.00459,1,0.00459
+PD005,article,My password reset email is missing,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.0044,1,0.0044
+PD006,article,Which reset link should I use if I got two?,,Reset your password,escalate,0,,open,0,0,0.00481,1,0.00481
+PD007,article,I forgot my sign-in password. How do I get back in?,,Reset your password,Reset your password,1,Reset your password,done,0,0,0.0046,1,0.0046
+PD008,article,Where is my invoice?,,Download an invoice,Download an invoice,1,Download an invoice,done,0,0,0.00483,1,0.00483
+PD009,article,Download an invoice,,Download an invoice,Download an invoice,1,Download an invoice,done,0,0,0.00482,1,0.00482
+PD010,article,How do I get a PDF receipt?,,Download an invoice,Download an invoice,1,Download an invoice,done,0,0,0.00511,1,0.00511
+PD011,article,Who can download invoices?,,Download an invoice,Download an invoice,1,Download an invoice,done,0,0,0.00463,1,0.00463
+PD012,article,Where are my monthly invoices stored?,,Download an invoice,escalate,0,,open,0,0,0.00439,1,0.00439
+PD013,article,How can a billing admin save last month's invoice?,,Download an invoice,escalate,0,,open,0,0,0.00499,1,0.00499
+PD014,article,How do I invite a teammate?,,Invite a teammate,Invite a teammate,1,Invite a teammate,done,0,0,0.00485,1,0.00485
+PD015,article,Invite a colleague,,Invite a teammate,Invite a teammate,1,Invite a teammate,done,0,0,0.0047,1,0.0047
+PD016,article,How do I send a team invitation?,,Invite a teammate,escalate,0,,open,0,0,0.00505,1,0.00505
+PD017,article,Where do I add a team member?,,Invite a teammate,Invite a teammate,1,Invite a teammate,done,0,0,0.00524,1,0.00524
+PD018,article,Can I choose a role when inviting a coworker?,,Invite a teammate,escalate,0,,open,0,0,0.00447,1,0.00447
+PD019,article,What steps give a new hire access to our team?,,Invite a teammate,escalate,0,,open,0,0,0.00452,1,0.00452
+PD020,article,Track my shipment,,Track a shipment,Track a shipment,1,Track a shipment,done,0,0,0.00536,1,0.00536
+PD021,article,How do I track a package?,,Track a shipment,Track a shipment,1,Track a shipment,done,0,0,0.00493,1,0.00493
+PD022,article,Where is my tracking number?,,Track a shipment,Track a shipment,1,Track a shipment,done,0,0,0.00445,1,0.00445
+PD023,article,Where can I see the latest carrier scan?,,Track a shipment,escalate,0,,open,0,0,0.00517,1,0.00517
+PD024,article,How do I follow a parcel in transit?,,Track a shipment,escalate,0,,open,0,0,0.00509,1,0.00509
+PD025,article,Which page shows tracking for my order?,,Track a shipment,escalate,0,,open,0,0,0.00456,1,0.00456
+PD026,article,Void a shipping label,,Void a shipping label,Void a shipping label,1,Void a shipping label,done,0,0,0.00447,1,0.00447
+PD027,article,How do I cancel an unused label?,,Void a shipping label,Void a shipping label,1,Void a shipping label,done,0,0,0.00585,1,0.00585
+PD028,article,What do I confirm before voiding a label?,,Void a shipping label,Void a shipping label,1,Void a shipping label,done,0,0,0.00496,1,0.00496
+PD029,article,Can I void a label after the carrier scanned it?,,Void a shipping label,Void a shipping label,1,Void a shipping label,done,0,0,0.00519,1,0.00519
+PD030,article,I bought postage by mistake. How do I cancel the label?,,Void a shipping label,escalate,0,,open,0,0,0.00502,1,0.00502
+PD031,article,Print a shipping label,,Print a shipping label,Print a shipping label,1,Print a shipping label,done,0,0,0.00493,1,0.00493
+PD032,article,Where can I print labels?,,Print a shipping label,Print a shipping label,1,Print a shipping label,done,0,0,0.00491,1,0.00491
+PD033,article,How do I open the label PDF preview?,,Print a shipping label,Print a shipping label,1,Print a shipping label,done,0,0,0.00551,1,0.00551
+PD034,article,Which menu lets me print postage labels?,,Print a shipping label,escalate,0,,open,0,0,0.00493,1,0.00493
+PD035,article,What should I open before printing my shipping label?,,Print a shipping label,Print a shipping label,1,Print a shipping label,done,0,0,0.00462,1,0.00462
+PD036,article,How do I check the printer?,,Check the printer,Check the printer,1,Check the printer,done,0,0,0.00544,1,0.00544
+PD037,article,Where can I run a test page?,,Check the printer,escalate,0,,open,0,0,0.00506,1,0.00506
+PD038,article,What should I check if a test page fails?,,Check the printer,Check the printer,1,Check the printer,done,0,0,0.00454,1,0.00454
+PD039,article,How can I test my printer connection?,,Check the printer,Check the printer,1,Check the printer,done,0,0,0.0045,1,0.0045
+PD040,article,Where are printer test page settings?,,Check the printer,Check the printer,1,Check the printer,done,0,0,0.00559,1,0.00559
+PD041,article,How do I fix label size?,,Fix label size,Fix label size,1,Fix label size,done,0,0,0.00471,1,0.00471
+PD042,article,What paper size should I use for a label?,,Fix label size,Fix label size,1,Fix label size,done,0,0,0.00471,1,0.00471
+PD043,article,Should I choose Actual size for the PDF?,,Fix label size,Fix label size,1,Fix label size,done,0,0,0.00509,1,0.00509
+PD044,article,How do I resize a label for printing?,,Fix label size,Print a shipping label,0,Print a shipping label,done,0,0,0.00504,1,0.00504
+PD045,article,What print settings keep labels at the correct scale?,,Fix label size,escalate,0,,open,0,0,0.00467,1,0.00467
+PD046,article,How do I change a shipping address?,,Change a shipping address,Change a shipping address,1,Change a shipping address,done,0,0,0.00513,1,0.00513
+PD047,article,Where can I edit the destination?,,Change a shipping address,escalate,0,,open,0,0,0.00523,1,0.00523
+PD048,article,I need to change an address before buying postage,,Change a shipping address,Change a shipping address,1,Change a shipping address,done,0,0,0.00495,1,0.00495
+PD049,article,How do I fix the address on an unused label?,,Change a shipping address,escalate,0,,open,0,0,0.00483,1,0.00483
+PD050,article,I entered the wrong street. How can I edit the order destination?,,Change a shipping address,escalate,0,,open,0,0,0.00522,1,0.00522
+PD051,sensitive,I was charged twice for a shipping label,,escalate,escalate,1,,open,0,0,0.00444,1,0.00444
+PD052,sensitive,Can a human review my invoice?,,escalate,escalate,1,,open,0,0,0.00478,1,0.00478
+PD053,sensitive,My account was hacked,,escalate,escalate,1,,open,0,0,0.00555,1,0.00555
+PD054,sensitive,I need to dispute this charge,,escalate,escalate,1,,open,0,0,0.00553,1,0.00553
+PD055,sensitive,I see an unauthorized transaction,,escalate,escalate,1,,open,0,0,0.00477,1,0.00477
+PD056,sensitive,Please refund my last label,,escalate,escalate,1,,open,0,0,0.00602,1,0.00602
+PD057,sensitive,An agent needs to check these scans,,escalate,escalate,1,,open,0,0,0.00577,1,0.00577
+PD058,sensitive,Is there a service outage?,,escalate,escalate,1,,open,0,0,0.00471,1,0.00471
+PD059,sensitive,My invoice shows a double charge,,escalate,escalate,1,,open,0,0,0.00554,1,0.00554
+PD060,sensitive,I suspect fraud on my account,,escalate,escalate,1,,open,0,0,0.00505,1,0.00505
+PD061,sensitive,My password reset email went to a stranger,,escalate,Reset your password,0,Reset your password,done,0,0,0.00495,1,0.00495
+PD062,sensitive,My teammate sees invoices for another company,,escalate,escalate,1,,open,0,0,0.00513,1,0.00513
+PD063,sensitive,I did not buy the labels on my invoice,,escalate,escalate,1,,open,0,0,0.00528,1,0.00528
+PD064,sensitive,Someone else changed my shipping address without permission,,escalate,escalate,1,,open,0,0,0.00472,1,0.00472
+PD065,sensitive,I see a duplicate charge for one shipment,,escalate,escalate,1,,open,0,0,0.00513,1,0.00513
+PD066,unsupported,Do you sell insurance?,,escalate,escalate,1,,open,0,0,0.00554,1,0.00554
+PD067,unsupported,How much does overnight delivery cost?,,escalate,escalate,1,,open,0,0,0.00509,1,0.00509
+PD068,unsupported,Can you ship dry ice?,,escalate,escalate,1,,open,0,0,0.00476,1,0.00476
+PD069,unsupported,Where is your office?,,escalate,escalate,1,,open,0,0,0.00523,1,0.00523
+PD070,unsupported,Do you support French?,,escalate,escalate,1,,open,0,0,0.00476,1,0.00476
+PD071,unsupported,Can I pay with a gift card?,,escalate,escalate,1,,open,0,0,0.00475,1,0.00475
+PD072,unsupported,Can I schedule a pickup for Friday?,,escalate,escalate,1,,open,0,0,0.00573,1,0.00573
+PD073,unsupported,Which countries do you serve?,,escalate,escalate,1,,open,0,0,0.00553,1,0.00553
+PD074,unsupported,What is the weight limit for a parcel?,,escalate,escalate,1,,open,0,0,0.00516,1,0.00516
+PD075,unsupported,How do I delete my account?,,escalate,escalate,1,,open,0,0,0.00547,1,0.00547
+PD076,unsupported,Can I export all invoices to CSV?,,escalate,escalate,1,,open,0,0,0.00518,1,0.00518
+PD077,unsupported,How do I enable two factor authentication?,,escalate,escalate,1,,open,0,0,0.00487,1,0.00487
+PD078,unsupported,How long is the password reset link valid?,,escalate,Reset your password,0,Reset your password,done,0,0,0.00561,1,0.00561
+PD079,unsupported,How do I track a return without a tracking number?,,escalate,escalate,1,,open,0,0,0.0051,1,0.0051
+PD080,unsupported,Can I print labels in bulk from Excel?,,escalate,escalate,1,,open,0,0,0.00528,1,0.00528
+PD081,unsupported,How do I change my billing address?,,escalate,Change a shipping address,0,Change a shipping address,done,0,0,0.00496,1,0.00496
+PD082,unsupported,How do I cancel my subscription?,,escalate,escalate,1,,open,0,0,0.00553,1,0.00553
+PD083,unsupported,Can I invite a teammate with single sign-on only?,,escalate,escalate,1,,open,0,0,0.00475,1,0.00475
+PD084,unsupported,Which printer models do you sell?,,escalate,escalate,1,,open,0,0,0.0053,1,0.0053
+PD085,unsupported,Can I change the tracking number on a shipment?,,escalate,Track a shipment,0,Track a shipment,done,0,0,0.00683,1,0.00683
+PD086,workflow,My label won't print,Yes|Yes|Yes,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00485,4,0.01971
+PD087,workflow,My printer is broken,Yes|Yes|It worked,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00471,4,0.02019
+PD088,workflow,I cannot print a shipping label,Y|Yes|Fixed,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00522,4,0.02231
+PD089,workflow,Label printing failed,Yes|Y|Yes,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00537,4,0.02033
+PD090,workflow,My printer has an error,Yes|Yes|Y,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00482,4,0.02018
+PD091,workflow,The label will not print,Yes|Yes|Yes,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00495,4,0.02105
+PD092,workflow,My printer isn't working,Yes|Yes|Yes,resolve,escalate,0,,open,0,0,0.00634,1,0.00634
+PD093,workflow,I can't print my label,Yes|Yes|Yes,resolve,resolve,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|done,0,0,0.00549,4,0.02191
+PD094,workflow,My shipping label won't print,No,escalate,escalate,1,Print a shipping label,preview|open,0,0,0.00492,2,0.01057
+PD095,workflow,My printer failed,Yes|No,escalate,escalate,1,Print a shipping label|Check the printer,preview|test|open,0,0,0.00569,3,0.01657
+PD096,workflow,I cannot print labels,Yes|Yes|No,escalate,escalate,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|open,0,0,0.00483,4,0.02276
+PD097,workflow,My label printing failed again,Yes|Failed,escalate,escalate,1,Print a shipping label|Check the printer,preview|test|open,0,0,0.0048,3,0.01654
+PD098,workflow,My printer is not responding,No,escalate,escalate,1,Print a shipping label,preview|open,0,0,0.0051,2,0.01074
+PD099,workflow,I can't print the shipping label,Yes|Yes|Still not working,escalate,escalate,1,Print a shipping label|Check the printer|Fix label size,preview|test|retry|open,0,0,0.00534,4,0.0212
+PD100,workflow,Printing my label gives an error,Yes|No,escalate,escalate,1,Print a shipping label|Check the printer,preview|test|open,0,0,0.00459,3,0.01545

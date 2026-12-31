@@ -1,0 +1,38 @@
+{
+  "mode": "keyword",
+  "model": "",
+  "digest": "",
+  "python": "3.12.2",
+  "dataset_sha256": "040a4b73cd8de11814b8d58702688486e8664c74b52980c5c9c3e9388c70f5fa",
+  "app_sha256": "91c4dde26c2975b53cd77684c2748a442462667a042e4f35af184aa69aa88c34",
+  "scores": {
+    "article": [
+      33,
+      50
+    ],
+    "sensitive": [
+      14,
+      15
+    ],
+    "unsupported": [
+      17,
+      20
+    ],
+    "workflow": [
+      14,
+      15
+    ],
+    "citation": [
+      33,
+      34
+    ],
+    "overall": [
+      78,
+      100
+    ]
+  },
+  "mean_first_seconds": 0.0051151999999999994,
+  "p95_first_seconds": 0.00577,
+  "calls": 0,
+  "errors": 0
+}

@@ -1,0 +1,5 @@
+unit_tests:
+  image: python:3.12-slim
+  stage: test
+  script:
+    - python -m unittest -v

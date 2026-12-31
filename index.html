@@ -1,0 +1,69 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Parcel Desk</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6f5;color:#19343a;font:16px/1.55 system-ui}header{background:#10373e;color:white}nav,main{max-width:880px;margin:auto;padding:20px}nav,.row,form{display:flex;gap:9px;align-items:center;flex-wrap:wrap}nav b{margin-right:auto;font-size:21px;letter-spacing:-1px}nav button{color:#dbece9;background:transparent;border:0}nav button.active{background:#26545a;color:white}button,input{font:inherit;border:1px solid #cad9d6;border-radius:10px;background:white;color:#14534f;padding:10px 14px}button{cursor:pointer;font-size:14px;font-weight:600}button:hover{background:#d4efe8;color:#173c39}input{flex:1;min-width:130px}form button{background:#08766a;color:white}article{background:white;padding:22px;border-radius:17px;border:1px solid #dbe4e1;margin:15px 0}h1{font-size:29px;letter-spacing:-1px;line-height:1.2;margin:10px 0}h3{margin:0}small{color:#51716e}#feed{max-height:49vh;overflow:auto;min-height:190px}.msg{background:#eff4f3;border-radius:14px;padding:13px 16px;margin:8px 0;width:fit-content;max-width:90%;white-space:pre-wrap;overflow-wrap:anywhere}.mine{margin-left:auto;background:#16464c;color:white}.msg b{display:block;font-size:12px;margin-bottom:4px}.msg button{display:block;margin-top:10px;padding:5px 9px;font-size:12px}form{margin-top:16px}#mode{color:#0d7164;font-size:13px;font-weight:bold}#warn{color:#a33911}p{white-space:pre-wrap}section[hidden]{display:none}@media(max-width:600px){nav b{width:100%}nav,main,article{padding:13px}button{padding:9px}h1{font-size:24px}}
+</style>
+<header><nav><b>◩ &nbsp; Parcel Desk</b><button>Chat</button><button>Knowledge base</button><button>Agent queue</button></nav></header>
+<main><small>LOCAL DEMO &nbsp; / &nbsp; Use fictional details only. Chats are stored on this computer.</small><p id=warn role=alert></p>
+<section><div class=row><h1 style="margin-right:auto">Customer support</h1><button id=fresh>＋ New chat</button></div>
+<article><div id=mode></div><div id=feed aria-live=polite></div><div class=row id=choices></div>
+<form id=chat><input required maxlength=1500 autocomplete=off placeholder="Ask a question…" aria-label="Message"><button>Send</button></form></article>
+<div class=row id=samples></div></section>
+<section hidden><h1>Knowledge base</h1><form id=find><input placeholder="Search articles…" aria-label="Search"><button>Search</button></form><div id=results></div></section>
+<section hidden><div class=row><h1>Agent queue</h1><button id=refresh>Refresh</button></div><div id=cases></div></section></main>
+<script>
+const $=s=>document.querySelector(s), el=(p,tag,t='')=>{let e=document.createElement(tag);e.textContent=t;p.append(e);return e},btn=(p,t,f)=>{let b=el(p,'button',t);b.onclick=f;return b}
+let id=localStorage.caseId||(localStorage.caseId=crypto.randomUUID().replaceAll('-','')),page=0,busy=false,last=''
+async function api(action,q='',key=id){
+ $('#warn').textContent=''
+ try{let r=await fetch('/api',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({id:key,action,q})});if(!r.ok)throw Error();return await r.json()}
+ catch(e){$('#warn').textContent='Could not reach Parcel Desk. Check the Python window and try again.';throw e}
+}
+function show(n,q=''){
+ page=n;document.querySelectorAll('section').forEach((s,i)=>s.hidden=i!==n)
+ document.querySelectorAll('nav button').forEach((b,i)=>b.classList.toggle('active',i===n))
+ if(n===0)sync();if(n===1){$('#find input').value=q;lookup(q)}if(n===2)queue()
+}
+function message(p,[who,t,src]){
+ let d=el(p,'div');d.className='msg'+(who==='Customer'?' mine':'');el(d,'b',who);d.append(t)
+ if(src)btn(d,'↗ '+src,()=>show(1,src))
+}
+async function sync(q=''){
+ if(busy)return
+ busy=true;$('#chat button').disabled=true
+ try{
+ let data=await api(q?'ask':'read',q),[log,step,status,model]=data
+ if(q)$('#chat input').value=''
+ if(last===JSON.stringify(data))return
+ last=JSON.stringify(data)
+ $('#mode').textContent=status?status+' · Case '+id.slice(0,8):model?'Local model · '+model:'Article search · Keyword mode'
+ let p=$('#feed');p.replaceChildren()
+ if(!log.length)message(p,['Support','How can I help? Ask about a shipment, billing or your account.'])
+ log.forEach(m=>message(p,m));p.scrollTop=p.scrollHeight
+ let c=$('#choices');c.replaceChildren()
+ if(!status){if(step)for(let a of ['Yes','No'])btn(c,a,()=>sync(a));btn(c,'Human agent',()=>sync('Human agent'))}
+ $('#chat').style.display=status==='Closed'?'none':'flex'
+ $('#samples').style.display=log.length?'none':'flex'
+ }finally{busy=false;$('#chat button').disabled=false}
+}
+async function lookup(q){
+ let rows=await api('search',q),p=$('#results');p.replaceChildren();el(p,'p',rows.length+' articles')
+ for(let [title,file,body] of rows){let d=el(p,'article');el(d,'small',file);el(d,'h3',title);el(d,'p',body)}
+}
+async function queue(){
+ let rows=await api('queue'),p=$('#cases');p.replaceChildren()
+ if(!rows.length)el(p,'article','No cases yet. Choose Human agent in Chat to try a handoff.')
+ for(let [key,log,reason,status] of rows){
+ let d=el(p,'article');el(d,'small',status+' · '+key.slice(0,8));el(d,'h3',reason);log.forEach(m=>message(d,m))
+ if(status==='Open'){let f=el(d,'form'),i=el(f,'input');i.required=true;i.maxLength=1500;i.placeholder='Write a reply';el(f,'button','Reply')
+ f.onsubmit=async e=>{e.preventDefault();await api('reply',i.value,key);queue()}
+ btn(d,'Close case',async()=>{await api('close','',key);queue()})}
+ }
+}
+document.querySelectorAll('nav button').forEach((b,i)=>b.onclick=()=>show(i))
+$('#refresh').onclick=queue
+$('#fresh').onclick=()=>{if(!busy){localStorage.removeItem('caseId');location.reload()}}
+$('#chat').onsubmit=e=>{e.preventDefault();sync($('#chat input').value.trim())}
+$('#find').onsubmit=e=>{e.preventDefault();lookup($('#find input').value)}
+for(let q of ['Where is my invoice?','My label won’t print','Track a shipment'])btn($('#samples'),q,()=>sync(q))
+show(0);setInterval(()=>{if(!page&&!busy&&$('#mode').textContent.startsWith('Open'))sync()},3500)
+</script></html>
