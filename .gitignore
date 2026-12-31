@@ -15,4 +15,26 @@ __pycache__/
 .idea/
 private/
 
+# Local evaluation exports
+failed_evaluations.csv
+failed_evaluations_*.csv
 evaluation/runs/
+
+# Local application data
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Local credentials
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Private customer data
+private/
+customer_data/
+chat_history/
